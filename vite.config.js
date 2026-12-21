@@ -1,6 +1,7 @@
-
 import { defineConfig } from 'vite'
 
 export default defineConfig({
-  base: '/asfport/',
+  // Use relative asset paths so GitHub Pages can load CSS and JS
+  // correctly from the /asfport/ project-site URL.
+  base: './',
 })
